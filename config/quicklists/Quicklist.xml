@@ -12,6 +12,8 @@
   <action id="CompareClipboardWithSelection" />
   <action id="Git.CompareWithBranch" />
   <action id="LocalHistory.ShowHistory" />
+  <action id="Maven.ExecuteGoal" />
+  <action id="Gradle.ExecuteTask" />
   <action id="Console.Transaction.Commit" />
   <action id="Console.Jdbc.ExplainPlan" />
 </list>
